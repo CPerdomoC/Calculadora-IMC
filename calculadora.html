@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora de IMC - Christhian Perdomo</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header>
+        <h1>Calculadora IMC</h1>
+    </header>
+
+    <main>
+        <div class="contenedor">
+            <h2>Introduce tus datos</h2>
+            
+            <input type="number" id="peso" placeholder="Peso en kg (ej: 70)">
+            <input type="number" id="altura" placeholder="Altura en cm (ej: 175)">
+            
+            <button onclick="calcularIMC()">Calcular IMC</button>
+
+            <div id="resultado">
+                <p id="texto-imc"></p>
+                <p id="texto-categoria"></p>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>Christhian Perdomo Casanova, 1º CFGS, IES Haría</p>
+    </footer>
+
+    <script src="calc.js"></script>
+
+</body>
+</html>
